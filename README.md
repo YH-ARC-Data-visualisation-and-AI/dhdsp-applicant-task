@@ -2,7 +2,7 @@
 
 This is the data task for applicants to the Developing Health Data Science Programme (DHDSP), a year-in-industry placement with the Yorkshire and Humber Applied Research Collaboration (ARC-YH).
 
-The task takes about **2 hours**. You'll use real, open data about children in England to answer a question a local authority might ask. There is no single right answer. We're interested in how you think, how you handle real data, and how clearly you explain what you found.
+The task takes about **2.5 hours**. You'll use real, open data about children in England to answer a question a local authority might ask. There is no single right answer. We're interested in how you think, how you handle real data, and how clearly you explain what you found.
 
 You don't need to be an expert coder. Applicants from computing, engineering, psychology and the quantitative social sciences are all welcome. The assessment gives as much weight to careful reasoning and clear communication as to technical skill.
 
@@ -14,7 +14,7 @@ A local authority's children's services team writes to you:
 
 ## Ground rules
 
-- **Spend about 2 hours**, and stop at 2.5 hours at most. We'd rather see a careful, honest, unfinished piece than a rushed one. Tell us what you would do next, and how long you spent.
+- **Spend about 2.5 hours**, and stop at 3 hours at most. We'd rather see a careful, honest, unfinished piece than a rushed one. Tell us what you would do next, and how long you spent.
 - **Use any tool you like:** Python, R, SQL, Stata, SPSS, QGIS, Excel or anything else. We will assess your reasoning, not your software choice.
 - **AI tools are allowed**, but tell us what you used them for (see "What to submit").
 
@@ -22,6 +22,7 @@ A local authority's children's services team writes to you:
 
 | Part | Suggested time | What to do |
 | --- | --- | --- |
+| Before you start: read around the subject | 15 min | Get to know the context: what SEN support and EHC plans are, how SEND is identified in England, and how child disadvantage is measured. You don't need to write anything up for this step. |
 | A. Understand and link the data | 30 min | Load the provided data files and join them by local authority. Report what didn't match, what was missing or suppressed, and what you did about it. |
 | B. Analyse | 45 min | Describe how SEN identification (SEN support and EHC plans) relates to child disadvantage. Make **one** chart that best answers the question. Optionally, fit a simple model and identify the local authorities that sit well below what you'd expect. |
 | C. Think critically | 25 min | In up to 300 words: what can this data tell the council, and what can't it? Consider alternative explanations, uncertainty, and the data you'd want next. |
@@ -46,7 +47,7 @@ All the data is open, aggregate and published under the Open Government Licence.
 Submit **one zip file** containing:
 
 1. **Your code, workbook or a step-by-step log** of what you did, so that someone else could repeat it.
-2. **A write-up of no more than 2 pages**, including your chart and a short data summary (below), covering Parts A to D. You can use [`submission_template.md`](submission_template.md) or the Word version, [`submission_template.docx`](submission_template.docx), as a starting point.
+2. **A write-up of no more than 2 pages**, including your chart and a short data summary (below), covering Parts A to D. You can use [`DHDSP_submission_template.md`](DHDSP_submission_template.md) or the Word version, [`DHDSP_submission_template.docx`](DHDSP_submission_template.docx), as a starting point.
 3. **Your final joined table as a CSV:** one row per local authority, with the columns you analysed. If you built it in Excel, save that sheet as CSV.
 4. **A short statement of any AI tools you used** and what for. Using AI won't count against you. Not being able to explain your own work, or the AI prompts you used, at interview will.
 

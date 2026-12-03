@@ -22,11 +22,11 @@ A local authority's children's services team writes to you:
 
 | Part | Suggested time | What to do |
 | --- | --- | --- |
-| Before you start: read around the subject | 15 min | Get to know the context: what SEN support and EHC plans are, how SEND is identified in England, and how child disadvantage is measured. You don't need to write anything up for this step. |
-| A. Understand and link the data | 45 min | Load the provided data files and join them by local authority. Report what didn't match, what was missing or suppressed, and what you did about it. |
-| B. Analyse | 45 min | Describe how SEN identification (SEN support and EHC plans) relates to child disadvantage. Make **one** chart that best answers the question. Optionally, fit a simple model and identify the local authorities that sit well below what you'd expect. |
-| C. Think critically | 25 min | In up to 300 words: what can this data tell the council, and what can't it? Consider alternative explanations, uncertainty, and the data you'd want next. |
-| D. Communicate | 20 min | Write up to 200 words for the council's children's services lead. Assume they're not an analyst. Give them a clear, proportionate answer. |
+| Before you start: read around the subject | ~15 min | Get to know the context: what SEN support and EHC plans are, how SEND is identified in England, and how child disadvantage is measured. You don't need to write anything up for this step. |
+| A. Understand and link the data | ~45 min | Load the provided data files and join them by local authority. Report what didn't match, what was missing or suppressed, and what you did about it. |
+| B. Analyse | ~45 min | Describe how SEN identification (SEN support and EHC plans) relates to child disadvantage. Make **one** chart that best answers the question. Optionally, fit a simple model and identify the local authorities that sit well below what you'd expect. |
+| C. Think critically | ~25 min | In up to 300 words: what can this data tell the council, and what can't it? Consider alternative explanations, uncertainty, and the data you'd want next. |
+| D. Communicate | ~20 min | Write up to 200 words for the council's children's services lead. Assume they're not an analyst. Give them a clear, proportionate answer. |
 
 ## The data
 

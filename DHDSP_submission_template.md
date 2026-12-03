@@ -1,6 +1,6 @@
 # DHDSP data task: write-up
 
-*Maximum 2 pages, including your chart. Spend about 2.5 hours (3 hours at most), including 15 minutes reading around the subject. Delete these instructions before submitting.*
+*Maximum 2 pages, including your chart. Spend about 2.5 hours (3 hours at most), including ~15 minutes reading around the subject. Delete these instructions before submitting.*
 
 **Time spent:** _ hours
 
@@ -20,21 +20,21 @@
 
 ## A. Understanding and linking the data
 
-*Suggested time: 45 min. Load the provided data files and join them by local authority. Report what didn't match, what was missing or suppressed, and what you did about it.*
+*Suggested time: ~45 min. Load the provided data files and join them by local authority. Report what didn't match, what was missing or suppressed, and what you did about it.*
 
 ## B. Analysis
 
-*Suggested time: 45 min. Describe how SEN identification (SEN support and EHC plans) relates to child disadvantage. Make **one** chart that best answers the question. Optionally, fit a simple model and identify the local authorities that sit well below what you'd expect.*
+*Suggested time: ~45 min. Describe how SEN identification (SEN support and EHC plans) relates to child disadvantage. Make **one** chart that best answers the question. Optionally, fit a simple model and identify the local authorities that sit well below what you'd expect.*
 
 *Your one chart goes here.*
 
 ## C. What this data can and can't tell us
 
-*Suggested time: 25 min. In up to 300 words: what can this data tell the council, and what can't it? Consider alternative explanations, uncertainty, and the data you'd want next.*
+*Suggested time: ~25 min. In up to 300 words: what can this data tell the council, and what can't it? Consider alternative explanations, uncertainty, and the data you'd want next.*
 
 ## D. Summary for the children's services lead
 
-*Suggested time: 20 min. Write up to 200 words for the council's children's services lead. Assume they're not an analyst. Give them a clear, proportionate answer.*
+*Suggested time: ~20 min. Write up to 200 words for the council's children's services lead. Assume they're not an analyst. Give them a clear, proportionate answer.*
 
 ## What I would do next
 

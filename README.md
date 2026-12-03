@@ -15,7 +15,7 @@ A local authority's children's services team writes to you:
 ## Ground rules
 
 - **Spend about 2 hours**, and stop at 2.5 hours at most. We'd rather see a careful, honest, unfinished piece than a rushed one. Tell us what you would do next, and how long you spent.
-- **Use any tool you like:** Python, R, SQL, Stata, SPSS, Excel or anything else. We mark your reasoning, not your software.
+- **Use any tool you like:** Python, R, SQL, Stata, SPSS, Excel or anything else. We will assess your reasoning, not your software choice.
 - **AI tools are allowed**, but tell us what you used them for (see "What to submit").
 
 ## The task

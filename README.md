@@ -4,7 +4,7 @@ This is the data task for applicants to the Developing Health Data Science Progr
 
 The task takes about **2 hours**. You'll use real, open data about children in England to answer a question a local authority might ask. There is no single right answer. We're interested in how you think, how you handle real data, and how clearly you explain what you found.
 
-You don't need to be an expert coder. Applicants from computing, engineering, psychology and the quantitative social sciences are all welcome. The marking gives as much weight to careful reasoning and clear communication as to technical skill.
+You don't need to be an expert coder. Applicants from computing, engineering, psychology and the quantitative social sciences are all welcome. The assessment gives as much weight to careful reasoning and clear communication as to technical skill.
 
 ## The scenario
 

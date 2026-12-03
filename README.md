@@ -46,7 +46,7 @@ All the data is open, aggregate and published under the Open Government Licence.
 Submit **one zip file** containing:
 
 1. **Your code, workbook or a step-by-step log** of what you did, so that someone else could repeat it.
-2. **A write-up of no more than 2 pages**, including your chart and a short data summary (below), covering Parts A to D. You can use [`submission_template.md`](submission_template.md) as a starting point.
+2. **A write-up of no more than 2 pages**, including your chart and a short data summary (below), covering Parts A to D. You can use [`submission_template.md`](submission_template.md) or the Word version, [`submission_template.docx`](submission_template.docx), as a starting point.
 3. **Your final joined table as a CSV:** one row per local authority, with the columns you analysed. If you built it in Excel, save that sheet as CSV.
 4. **A short statement of any AI tools you used** and what for. Using AI won't count against you. Not being able to explain your own work, or the AI prompts you used, at interview will.
 

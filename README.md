@@ -54,11 +54,11 @@ Submit **one zip file** containing:
 
 Start your write-up with a short box or table describing your final joined table:
 
-- **Rows:** how many local authorities are in it, and which (if any) you dropped or couldn't match, with the reason.
+- **Rows:** how many local authorities are in it.
 - **Join:** which column(s) you joined on, and how you checked the join worked.
 - **Columns:** each variable you analysed, its source file and the time period you used.
-- **Missing or unusual values:** any blanks, notes or very small areas, and what you did about them.
 - **Exclusions:** anything you filtered out (e.g. national rows, totals, school phases) and why.
+- **Any other notes:** anything else you noticed about the final data or any missing data you noticed.
 
 ## At interview
 

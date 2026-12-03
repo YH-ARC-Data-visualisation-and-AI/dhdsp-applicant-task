@@ -1,4 +1,4 @@
-# Developing Health Data Science Programme: applicant data task
+# Developing Health Data Science Programme: Applicant Data Task
 
 This is the data task for applicants to the Developing Health Data Science Programme (DHDSP), a year-in-industry placement with the Yorkshire and Humber Applied Research Collaboration (ARC-YH).
 

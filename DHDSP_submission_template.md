@@ -20,7 +20,7 @@
 
 ## A. Understanding and linking the data
 
-*Suggested time: 30 min. Load the provided data files and join them by local authority. Report what didn't match, what was missing or suppressed, and what you did about it.*
+*Suggested time: 45 min. Load the provided data files and join them by local authority. Report what didn't match, what was missing or suppressed, and what you did about it.*
 
 ## B. Analysis
 

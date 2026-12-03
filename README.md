@@ -15,7 +15,7 @@ A local authority's children's services team writes to you:
 ## Ground rules
 
 - **Spend about 2 hours**, and stop at 2.5 hours at most. We'd rather see a careful, honest, unfinished piece than a rushed one. Tell us what you would do next, and how long you spent.
-- **Use any tool you like:** Python, R, SQL, Stata, SPSS, Excel or anything else. We will assess your reasoning, not your software choice.
+- **Use any tool you like:** Python, R, SQL, Stata, SPSS, QGIS, Excel or anything else. We will assess your reasoning, not your software choice.
 - **AI tools are allowed**, but tell us what you used them for (see "What to submit").
 
 ## The task
@@ -32,7 +32,7 @@ A local authority's children's services team writes to you:
 All files are in [`data/`](data/). [`data/data_dictionary.md`](data/data_dictionary.md) explains every column and links to the original sources.
 
 | File | Source | What it contains |
-| --- | --- | --- |
+| ---  | --- | --- |
 | `sen_by_la.csv` | Department for Education, *Special educational needs in England* | Pupils with SEN support and EHC plans by local authority and school phase, January 2024 to 2026 |
 | `child_health_by_la.csv` | OHID Fingertips | Children in relative low-income families, school readiness at the end of Reception, and premature births |
 | `deprivation_by_la.csv` | MHCLG, English Indices of Deprivation 2025 | Index of Multiple Deprivation and Income Deprivation Affecting Children Index (IDACI) by local authority |
